@@ -42,8 +42,16 @@
     }
   },
   "expo": {
+    "version": "1.0.2",
     "android": {
-      "package": "com.victorapp.comidarica"
-    }
+      "package": "com.victorapp.comidarica",
+      "versionCode": 3
+    },
+    "extra": {
+      "eas": {
+        "projectId": "933d099c-17bf-4b4d-ab03-e90148d1c01a"
+      }
+    },
+    "owner": "leonardo321"
   }
 }

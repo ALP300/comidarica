@@ -13,6 +13,18 @@ export interface Dish {
     calories?: number;
 }
 
+export interface Product {
+    id: number;
+    nombre: string;
+    descripcion: string;
+    precio: string; 
+    imagen_url: string;
+    categoria_id: number;
+    disponible: boolean;
+    created_at: string;
+    categoria_nombre: string;
+}
+
 export interface Restaurant {
     id: string;
     name: string;

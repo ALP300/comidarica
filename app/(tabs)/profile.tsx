@@ -20,8 +20,7 @@ export default function ProfileScreen() {
                 </View>
                 <Text style={styles.name}>{MOCK_USER.name}</Text>
                 <Text style={styles.email}>{MOCK_USER.email}</Text>
-            </View>
-
+            </View>      
             <ScrollView style={styles.content}>
                 {settings.map((item, index) => (
                     <Pressable key={index} style={styles.option} onPress={() => console.log(item.label)}>
